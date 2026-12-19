@@ -194,15 +194,7 @@ the remaining 31 posts. See the [release notes](data/annotation/RELEASE.md).
 
 ## Declaration of AI assistance
 
-OpenAI Codex helped implement and test SwitchLab, the XLM-R training and export
-workflow, and draft the application documentation and report appendix. It also
-extracted the confirmed workbook review and helped prepare the offline form,
-annotation guide and release scripts.
-
-This project was developed with the help of an AI assistant (Claude, by Anthropic). It helped with:
-
-* writing and debugging the code;
-* drafting the notebook explanations and the report;
-* pre-annotating the token tags and sentiment of the 100-post sample. The draft CSVs remain unchanged for reproducibility. The sentiment release records the human reviews separately.
+OpenAI Codex helped implement and test SwitchLab, draft the application documentation and report appendix. It also
+extracted the confirmed workbook review and helped prepare the offline form.
 
 The team reviewed, ran and verified all code and results, and is responsible for the submitted work.
